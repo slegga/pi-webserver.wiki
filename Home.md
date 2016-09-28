@@ -1,0 +1,3 @@
+### Welcome to the pi-webserver wiki!
+ 
+This is a test project for setting up a home web-server. My ISP do not allowed open ports bellow 1024. I have used no-ip.com because of forward of port 80. I did not mange to do this for port 443 even thou I manage to set up nginx with TLS I turned it of because of complications with accessing from mobile phone. You have to first write in dns name and then get error. Then you must put https in front. This is cumbersome. So Google authenticator will be the prefared inlogging method since the password then will alter each time.
